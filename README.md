@@ -1,4 +1,4 @@
-# Coach — IEML Translator (GUI)
+# IEML Parser (GUI)
 
 This repository contains a Python desktop app that translates **English → IEML** (best-effort) and can also do **IEML → English** explanations using a reverse lexicon.
 
