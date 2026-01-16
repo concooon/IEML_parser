@@ -1,0 +1,7 @@
+# This project has no hard third-party runtime dependencies.
+# Tkinter is part of the standard library on many Python installs, but on some
+# Linux distros you may need to install it via your package manager.
+#
+# Optional: improves tokenization/POS tagging/lemmatization when available.
+# The app runs without NLTK.
+nltk>=3.8
